@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#071019" />
+    <title>JARVIS</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2228%22 fill=%22%23071119%22 stroke=%22%2365dcff%22 stroke-width=%224%22/><circle cx=%2232%22 cy=%2232%22 r=%227%22 fill=%22%2365dcff%22/></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true"></div>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>JARVIS</span>
+        </div>
+        <div class="status">
+          <span class="status-dot"></span>
+          <span id="systemStatus">SYSTEM ONLINE</span>
+        </div>
+      </header>
+
+      <section class="core" aria-label="JARVIS assistant">
+        <div class="orb-wrap">
+          <div class="orb-rings" aria-hidden="true">
+            <span class="ring ring-a"></span>
+            <span class="ring ring-b"></span>
+            <span class="ring ring-c"></span>
+          </div>
+          <button id="voiceButton" class="orb" type="button" aria-label="Start voice input">
+            <div class="orb-glow"></div>
+            <div class="orb-grid"></div>
+            <div class="orb-center">
+              <span class="power-icon"></span>
+            </div>
+          </button>
+        </div>
+
+        <div class="conversation">
+          <p id="eyebrow" class="eyebrow">AWAITING COMMAND</p>
+          <h1 id="assistantText">How can I assist you?</h1>
+        </div>
+      </section>
+
+      <section class="console" aria-label="Conversation">
+        <div id="messages" class="messages"></div>
+        <form id="commandForm" class="command-bar">
+          <button id="listenButton" class="mic-button" type="button" aria-label="Start listening">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 15.5a3.5 3.5 0 0 0 3.5-3.5V6A3.5 3.5 0 0 0 8.5 6v6a3.5 3.5 0 0 0 3.5 3.5Z" />
+              <path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3M9 21h6" />
+            </svg>
+          </button>
+          <input
+            id="commandInput"
+            type="text"
+            autocomplete="off"
+            placeholder="Enter a command..."
+            aria-label="Enter a command"
+          />
+          <button class="send-button" type="submit" aria-label="Send command">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m5 12 14-7-4.5 14-3-5-6.5-2Z" />
+              <path d="m11.5 14 3.5-4.5" />
+            </svg>
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
